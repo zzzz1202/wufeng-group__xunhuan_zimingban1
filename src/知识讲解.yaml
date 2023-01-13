@@ -8,17 +8,17 @@ $schema: Dialog
        等级: 1 
     
 
-    -  标题: Part1 列表
+    -  标题: Part1 while 循环语句
        等级: 1
     
 
 
-    -  标题: Part2 元组
+    -  标题: Part2 while True 循环语句
        等级: 1
     
   
 
-    -  标题: Part3 字典
+    -  标题: Part3 for 循环语句
        等级: 1
     
   
