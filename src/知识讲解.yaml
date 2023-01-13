@@ -1,7 +1,7 @@
 $schema: Dialog
 
 对话:
-  标题: Python 其他数据类型
+  标题: Python 循环
   大纲列表:
       
     -  标题: 温故知新
