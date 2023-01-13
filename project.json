@@ -1,0 +1,16 @@
+{
+  "name": "循环 子铭版",
+  "description": "1",
+  "version": "0.0.1",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://cleword.cn/modelling/surfer/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://cleword.cn/client/surfer/#/system"
+  },
+  "cover": "https://static.cleword.cn/uploads/f7cd58e0/ma1ZLgSY64rRAgD2JGskt.webp.png"
+}

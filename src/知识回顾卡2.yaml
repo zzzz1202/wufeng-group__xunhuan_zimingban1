@@ -1,0 +1,82 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 知识回顾卡
+  脚标: true  
+  背景颜色: 白
+  
+  内容:
+      
+      
+      - 故事:
+        - 布局:
+            可视宽度: 大            
+        - 文本:
+            内容: |
+              <h2><center>Part1 列表</h2></center>
+        - 文本:
+            内容: |                            
+              **<font color=#683AF0>用途</font>**：存储+访问元素（值/变量）
+
+              **<font color=#683AF0>创建</font>**：逗号分隔，[  ] 括起来
+
+            对齐: 居左
+        - 图片:
+            路径:  https://static.cleword.cn/uploads/f7cd58e0/vOLcc_wGlj9m-OgevuDNa.webp.png   
+        - 图片:
+            路径: https://static.cleword.cn/uploads/f7cd58e0/uHVEACw9lQDgyj5Tnm11N.webp.png
+        - 图片:
+            路径: https://static.cleword.cn/uploads/f7cd58e0/rbbyln31_BHK6P7BVvBB8.webp.png
+        - 图片:
+            路径: https://static.cleword.cn/uploads/f7cd58e0/jgzxfAg3OMTm0NeaE8xDK.webp.png
+        - 图片:
+            路径: https://static.cleword.cn/uploads/f7cd58e0/iCnhabjUw-5V6OOCwZEjx.webp.png
+
+
+
+      - 故事:
+        - 布局:
+            可视宽度: 大            
+        - 文本:
+            内容: |
+              <h2><center>Part2 元组</h2></center>
+        - 文本:
+            内容: |
+              **<font color=#683AF0>用途</font>**：存敏感信息
+              **<font color=#683AF0>特点</font>**：元素信息不可变 
+              **<font color=#683AF0>创建</font>**：逗号分隔，(  ) 括起来      
+            对齐: 居左
+        - 图片:
+            路径: https://static.cleword.cn/uploads/f7cd58e0/K_UP-BonpMekr_375r7b7.webp.png
+        - 图片:
+            路径: https://static.cleword.cn/uploads/f7cd58e0/T4DttC8xi0ROxDzNCY4QI.webp.png
+
+      
+      
+      - 故事:
+        - 布局:
+            可视宽度: 大            
+        - 文本:
+            内容: |
+              <h2><center>Part3 字典</h2></center>
+        - 文本:
+            内容: |              
+              **<font color=#683AF0>特点</font>**：键和键值：相互唯一 
+              **<font color=#683AF0>创建</font>**：冒号连接键与键值，{  } 括起来
+            对齐: 居左
+        - 图片:
+            路径: https://static.cleword.cn/uploads/f7cd58e0/WXiSYQtJZV4kgFximxW0e.webp.png
+        - 图片:
+            路径: https://static.cleword.cn/uploads/f7cd58e0/eDFNjEHhzKHRhct3hdoOJ.webp.png
+
+      
+      
+      - 故事:
+        - 布局:
+            可视宽度: 大            
+        - 文本:
+            内容: |
+              <h2><center>总结</h2></center>
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/f7cd58e0/4VMBeq045p3PCgIqEJcRI.webp.png

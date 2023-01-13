@@ -1,0 +1,15 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: Python 其他数据类型
+  脚标: true
+  进度展示: 
+    隐藏
+
+
+  内容:
+    - 图文:
+        图片: https://res.pandateacher.com/P7BBEPLK1672332444257.png
+        文本: |
+              ###📲其他数据类型🗄️
+    - 跳转: 知识讲解
