@@ -13,25 +13,19 @@ $schema: Slideshow
             可视宽度: 大            
         - 文本:
             内容: |
-              <h2><center>Part1 列表</h2></center>
+              <h2><center>Part1 while 循环语句</h2></center>
         - 文本:
             内容: |                            
-              **<font color=#683AF0>用途</font>**：存储+访问元素（值/变量）
-
-              **<font color=#683AF0>创建</font>**：逗号分隔，[  ] 括起来
-
+              **<font color=#683AF0>while 循环语句</font>**
+              作用：无限循环
+              特点：满足条件，循环停止（记得加上限制、自增变量）              
             对齐: 居左
         - 图片:
-            路径:  https://static.cleword.cn/uploads/f7cd58e0/vOLcc_wGlj9m-OgevuDNa.webp.png   
+            路径: https://static.cleword.cn/uploads/f7cd58e0/VEgpNARfwoKnF8e-P34Cs.webp.png
         - 图片:
-            路径: https://static.cleword.cn/uploads/f7cd58e0/uHVEACw9lQDgyj5Tnm11N.webp.png
+            路径: https://static.cleword.cn/uploads/f7cd58e0/FyPfRneZSpOG1-haC6XRY.webp.png
         - 图片:
-            路径: https://static.cleword.cn/uploads/f7cd58e0/rbbyln31_BHK6P7BVvBB8.webp.png
-        - 图片:
-            路径: https://static.cleword.cn/uploads/f7cd58e0/jgzxfAg3OMTm0NeaE8xDK.webp.png
-        - 图片:
-            路径: https://static.cleword.cn/uploads/f7cd58e0/iCnhabjUw-5V6OOCwZEjx.webp.png
-
+            路径: https://static.cleword.cn/uploads/f7cd58e0/VVEqB9x2bTi9Y9LSn5Jcl.webp.png
 
 
       - 故事:
@@ -77,6 +71,9 @@ $schema: Slideshow
         - 文本:
             内容: |
               <h2><center>总结</h2></center>
+              Part1 while 循环语句       
+              Part2 while True 循环语句
+              Part3 for 循环语句
 
         - 图片:
             路径: https://static.cleword.cn/uploads/f7cd58e0/4VMBeq045p3PCgIqEJcRI.webp.png
