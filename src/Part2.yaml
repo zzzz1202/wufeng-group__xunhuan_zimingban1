@@ -1,10 +1,10 @@
 $schema: Dialog
 
 对话:
-  标题: Part2 元组
+  标题: Part2 while True 循环语句
   大纲列表:
 
-    -  标题: Part2 元组
+    -  标题: Part2 while True 循环语句
        等级: 1
   
 
@@ -24,7 +24,7 @@ $schema: Dialog
 
     
     - 大纲:
-        标题: Part2 元组
+        标题: Part2 while True 循环语句
         等级: 1
 
     
@@ -34,6 +34,22 @@ $schema: Dialog
         说:
         - |
          元组，这个名字听起来好……高级😂
+    - 内嵌沙盒:
+       类型: pc-normal
+       代码片段: |
+          # 起始数字
+          a = 3
+          # 构建循环
+          while True: # 无限循环
+            if a == 6: # 停止条件
+              print("等于", a, "完成")
+              break # 这个关键字会停止循环
+            elif a < 6: # 如果比6小，+2
+              a = a + 2
+              print("+2 等于", a)
+            else: # 如果比6大，-1
+              a = a - 1
+              print("-2 等于", a)
     - 发言:
         谁: 吴枫
         自动播放: 是
