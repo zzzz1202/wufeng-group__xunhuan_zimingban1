@@ -77,11 +77,6 @@ $schema: Slideshow
         - 文本:
             内容: |
               <h2><center>总结</h2></center>
-        - 文本:
-            内容: |
-              Part1 while 循环语句       
-              Part2 while True 循环语句
-              Part3 for 循环语句
 
         - 图片:
             路径: https://static.cleword.cn/uploads/f7cd58e0/5ckW4LWLoYoVUAegwDzJM.webp.png
