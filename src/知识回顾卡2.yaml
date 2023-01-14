@@ -76,9 +76,9 @@ $schema: Slideshow
             可视宽度: 大            
         - 文本:
             内容: |
-        - 文本:
-            内容: |              
               <h2><center>总结</h2></center>
+        - 文本:
+            内容: |
               Part1 while 循环语句       
               Part2 while True 循环语句
               Part3 for 循环语句
