@@ -157,11 +157,34 @@ $schema: Dialog
         地址: https://static.cleword.cn/uploads/f7cd58e0/0cnu8NNnue5_zEFgxEeJs.webp.png
     - 发言:
         谁: 吴枫
+        自动播放: 是
         说:                
-          - 到这里，**Part3 字典** 的部分就结束了。
+          - 不错！知道举一反三了，说明看明白了。
+          - 但是有没有发现我们输出的结果有些不同？
+    - 发言:
+        谁: 小5
+        说:
+        - |
+         吴老师的结果是每个之间空行的，而小南的是比较紧凑的。
+    - 发言:
+        谁: 吴枫
+        自动播放: 是
+        说:                
+          - 观察得很仔细！那就是 print('\n') 的原因👌
+    - 发言:
+        谁: 吴枫
+        自动播放: 是
+        说:                
+          - 到这里，**Part3 for 循环语句** 的部分就结束了。
           - 我们来一起回顾一下吧
     - 图片:
-        地址: https://static.cleword.cn/uploads/f7cd58e0/yG-Oh_7sA8eVizaFqFTrV.webp.png
+        地址: https://static.cleword.cn/uploads/f7cd58e0/_QE6mu_aH5B6oCh9Utpuj.webp.png
+    - 图片:
+        地址: https://static.cleword.cn/uploads/f7cd58e0/_xuVwhb26iGskoaqoBZXS.webp.png
+    - 图片:
+        地址: https://static.cleword.cn/uploads/f7cd58e0/XqTUeDm6HLJiJ4tfdqrjt.webp.png
+    - 图片:
+        地址: https://static.cleword.cn/uploads/f7cd58e0/vOdPTxiiXqpnrPJlzqS8g.webp.png
     - 单选:
         选项:
           - 👌
