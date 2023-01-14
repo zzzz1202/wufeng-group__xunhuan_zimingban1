@@ -1,10 +1,10 @@
 $schema: Dialog
 
 对话:
-  标题: Part1 列表
+  标题: Part1 while 循环语句
   大纲列表:
 
-    -  标题: Part1 列表
+    -  标题: Part1 while 循环语句
        等级: 1
   
 
