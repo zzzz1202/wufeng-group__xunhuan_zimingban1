@@ -76,6 +76,10 @@ $schema: Dialog
         自动播放: 是
         说:
           - 没错！
+          - |
+            #### 要启动无限循环，需要使用 while True 循环语句。
+            * 要停止循环执行，使用break关键字；
+            * 如果在某些时候需要跳过循环中的其余代码并重新开始，则需要使用continue关键字。
     - 图片:
         地址: https://static.cleword.cn/uploads/f7cd58e0/CghdasyMJdTJLXY00qv3G.webp.png
     - 图片:
