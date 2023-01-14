@@ -36,7 +36,7 @@ $schema: Slideshow
               <h2><center>Part2 while True 循环语句</h2></center>
         - 文本:
             内容: |
-              **<font color=#683AF0>while True </font>**
+              **<font color=#683AF0>while True 循环语句</font>**
               作用：无限循环中，设置“停止点”（break）              
             对齐: 居左
         - 图片:
@@ -53,16 +53,21 @@ $schema: Slideshow
             可视宽度: 大            
         - 文本:
             内容: |
-              <h2><center>Part3 字典</h2></center>
+              <h2><center>Part3 for 循环语句</h2></center>
         - 文本:
             内容: |              
-              **<font color=#683AF0>特点</font>**：键和键值：相互唯一 
-              **<font color=#683AF0>创建</font>**：冒号连接键与键值，{  } 括起来
+              **<font color=#683AF0>for 循环语句</font>**
+              作用：操作列表内元素
+              遍历：将列表内元素依次全部提取
             对齐: 居左
         - 图片:
-            路径: https://static.cleword.cn/uploads/f7cd58e0/WXiSYQtJZV4kgFximxW0e.webp.png
+            路径: https://static.cleword.cn/uploads/f7cd58e0/_QE6mu_aH5B6oCh9Utpuj.webp.png
         - 图片:
-            路径: https://static.cleword.cn/uploads/f7cd58e0/eDFNjEHhzKHRhct3hdoOJ.webp.png
+            路径: https://static.cleword.cn/uploads/f7cd58e0/_xuVwhb26iGskoaqoBZXS.webp.png
+        - 图片:
+            路径: https://static.cleword.cn/uploads/f7cd58e0/XqTUeDm6HLJiJ4tfdqrjt.webp.png
+        - 图片:
+            路径: https://static.cleword.cn/uploads/f7cd58e0/vOdPTxiiXqpnrPJlzqS8g.webp.png
 
       
       
