@@ -101,27 +101,6 @@ $schema: Dialog
         谁: 吴枫
         自动播放: 是
         说:
-          - 情况如何？做出来了吗？
-    - 内嵌沙盒:
-       类型: pc-normal
-       代码片段: |
-            # 起始数字
-            a = 3
-            # 构建循环
-            while True: # 无限循环
-              if a == 6: # 停止条件：数字为6
-                print("等于", a, "完成")
-                break # 这个关键字会停止循环
-              elif a < 6: # 如果比6小，+2
-                a = a + 2
-                print("+2 等于", a)
-              else: # 如果比6大，-1
-                a = a - 1
-                print("-2 等于", a)
-    - 发言:
-        谁: 吴枫
-        自动播放: 是
-        说:
           - |
            怎么样？成功了吗？
     - 单选:
@@ -146,32 +125,30 @@ $schema: Dialog
     - 内嵌沙盒:
        类型: pc-normal
        代码片段: |
-            # 信息表
-            info_table = (
-              ("吴枫", "男", 183) , 
-              ("小南", "女", 173) ,
-              ("小5", "女", 160)
-              )
-            # 打印相关信息
-            print(info_table[1])
-            print(info_table[1][0])
+            # 起始数字
+            a = 3
+            # 构建循环
+            while True: # 无限循环
+              if a == 6: # 停止条件：数字为6
+                print("等于", a, "完成")
+                break # 这个关键字会停止循环
+              elif a < 6: # 如果比6小，+2
+                a = a + 2
+                print("+2 等于", a)
+              else: # 如果比6大，-1
+                a = a - 1
+                print("-2 等于", a)
     - 发言:
         谁: 吴枫
         说:                
-          - 到这里，**Part2 元组** 的部分就结束了。
-    - 发言:
-        谁: 小南
-        说:
-        - |
-         这么快！
-    - 发言:
-        谁: 吴枫
-        自动播放: 是
-        说: 
-          - 我们会的地方，就不重复讲了。先苦后甜😉
+          - 到这里，**Part2 while True 循环语句** 的部分就结束了。
           - 我们来一起回顾一下吧
     - 图片:
-        地址: https://static.cleword.cn/uploads/f7cd58e0/qhF--gLguy90nZ4oFl0ls.webp.png
+        地址: https://static.cleword.cn/uploads/f7cd58e0/rTlAWRRICp375mcwiUOHj.webp.png
+    - 图片:
+        地址: https://static.cleword.cn/uploads/f7cd58e0/wPPvsBc8SFcvpKLuZctRI.webp.png
+    - 图片:
+        地址: https://static.cleword.cn/uploads/f7cd58e0/H9q8pWT6GmTLI6I757tie.webp.png
     - 单选:
         选项:
           - 👌
