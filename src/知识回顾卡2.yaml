@@ -33,17 +33,18 @@ $schema: Slideshow
             可视宽度: 大            
         - 文本:
             内容: |
-              <h2><center>Part2 元组</h2></center>
+              <h2><center>Part2 while True 循环语句</h2></center>
         - 文本:
             内容: |
-              **<font color=#683AF0>用途</font>**：存敏感信息
-              **<font color=#683AF0>特点</font>**：元素信息不可变 
-              **<font color=#683AF0>创建</font>**：逗号分隔，(  ) 括起来      
+              **<font color=#683AF0>while True </font>**
+              作用：无限循环中，设置“停止点”（break）              
             对齐: 居左
         - 图片:
-            路径: https://static.cleword.cn/uploads/f7cd58e0/K_UP-BonpMekr_375r7b7.webp.png
+            路径: https://static.cleword.cn/uploads/f7cd58e0/rTlAWRRICp375mcwiUOHj.webp.png
         - 图片:
-            路径: https://static.cleword.cn/uploads/f7cd58e0/T4DttC8xi0ROxDzNCY4QI.webp.png
+            路径: https://static.cleword.cn/uploads/f7cd58e0/wPPvsBc8SFcvpKLuZctRI.webp.png
+        - 图片:
+            路径: https://static.cleword.cn/uploads/f7cd58e0/H9q8pWT6GmTLI6I757tie.webp.png
 
       
       
