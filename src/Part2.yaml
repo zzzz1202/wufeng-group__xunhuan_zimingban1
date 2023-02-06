@@ -53,7 +53,7 @@ $schema: Dialog
           # 构建循环
           while True: # 无限循环
             if i == 8192: # 停止条件
-              print("等于", i, "完成")
+              print("*2 等于", i, "完成")
               break # 这个关键字会停止循环
             elif i < 8192: # 如果比8192小，*2
               i = i * 2
@@ -138,9 +138,12 @@ $schema: Dialog
               else: # 如果比6大，-1
                 a = a - 1
                 print("-2 等于", a)
+    - 图片:
+        地址: https://res.pandateacher.com/F5OB1KKR1675675756758.png
     - 发言:
         谁: 吴枫
-        说:                
+        说:  
+          - 这是上面的循环的可视化          
           - 到这里，**Part2 while True 循环语句** 的部分就结束了。
           - 我们来一起回顾一下吧
     - 图片:
